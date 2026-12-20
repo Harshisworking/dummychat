@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "To-do list",
-  description: "A simple to-do list built with Next.js, Prisma and Postgres",
+  description: "A simple to-do list built with Next.js, Express and Prisma",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

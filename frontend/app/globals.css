@@ -66,5 +66,6 @@ li.done .check { background: #16a34a; border-color: #16a34a; color: #fff; }
 .delete { padding: 6px 10px; font-size: 0.85rem; color: #b91c1c; }
 
 .empty { color: #78716c; }
+.error { color: #b91c1c; }
 
 :focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }

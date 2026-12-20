@@ -1,29 +1,8 @@
-# To-do app
+# To-do app: frontend + backend
 
-Next.js (App Router) + Prisma + Postgres.
+Two separate projects, each with its own `package.json` and `node_modules`.
 
-## Setup
+- `backend/`  Express + Prisma + Postgres API (port 4000)
+- `frontend/` Next.js (React) UI (port 3000)
 
-1. Install dependencies:
-   ```
-   npm install
-   ```
-2. Create your env file and set `DATABASE_URL` to your Postgres database:
-   ```
-   cp .env.example .env
-   ```
-3. Create the table:
-   ```
-   npx prisma db push
-   ```
-4. Start the app:
-   ```
-   npm run dev
-   ```
-   Open http://localhost:3000
-
-## Quick local Postgres (optional)
-
-```
-docker run --name todo-pg -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=todo_app -p 5432:5432 -d postgres:16
-```
+Run the backend first, then the frontend. See the README in each folder.
